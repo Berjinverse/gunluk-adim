@@ -6,7 +6,7 @@ Bu proje, *Web Geliştirme; Yapay Zeka Proje Yönergesi* kapsamında hazırlanm�
 
 ![Uygulama ekran görüntüsü](docs/ekran-goruntusu.png)
 
-- **Canlı bağlantı:** `BURAYA_CANLI_LINKI_YAPIŞTIRIN`
+- **Canlı bağlantı:** `https://app.netlify.com/projects/gunluk-adim/overview`
 - **GitHub deposu:** `BURAYA_GITHUB_LINKINI_YAPIŞTIRIN`
 
 ## Özellikler
