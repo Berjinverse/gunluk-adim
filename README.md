@@ -7,7 +7,7 @@ Bu proje, *Web Geliştirme; Yapay Zeka Proje Yönergesi* kapsamında hazırlanm�
 ![Uygulama ekran görüntüsü](docs/ekran-goruntusu.png)
 
 - **Canlı bağlantı:** `https://app.netlify.com/projects/gunluk-adim/overview`
-- **GitHub deposu:** `BURAYA_GITHUB_LINKINI_YAPIŞTIRIN`
+- **GitHub deposu:** `https://github.com/Berjinverse/gunluk-adim`
 
 ## Özellikler
 
@@ -36,7 +36,7 @@ Bilgisayarında [Node.js](https://nodejs.org) (18 veya üzeri) kurulu olmalıdı
 
 ```bash
 # 1. Depoyu indir
-git clone BURAYA_GITHUB_LINKINI_YAPIŞTIRIN
+git clone https://github.com/Berjinverse/gunluk-adim
 cd gunluk-adim
 
 # 2. Paketleri kur
@@ -103,4 +103,4 @@ Geliştirme sürecinde yapay zeka asistanı olarak **Claude** kullanılmıştır
 
 ## Geliştirici
 
-`ADINIZ SOYADINIZ`
+`Berjin Bigçe`
